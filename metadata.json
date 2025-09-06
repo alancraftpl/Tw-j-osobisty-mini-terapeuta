@@ -1,0 +1,5 @@
+{
+  "name": "AI Mood Journal – Mini-Terapeuta",
+  "description": "An AI-powered mood journal that helps users track their feelings, provides supportive feedback using the Gemini API, visualizes mood trends, and allows exporting the journal.",
+  "requestFramePermissions": []
+}
